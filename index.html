@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maatu Shree Comfort Stay</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fcfcfc;
+            color: #333;
+        }
+        header {
+            background-color: #ff8c00;
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        nav {
+            background-color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            background-color: #ff8c00;
+            color: white;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #fff3e0;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        .hero h2 {
+            color: #d84315;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        .rating {
+            color: #e65100;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+        .section-title {
+            color: #d84315;
+            border-bottom: 3px solid #ff8c00;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+        .features-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .features-list li {
+            background: #fff8e1;
+            margin: 10px 0;
+            padding: 15px;
+            border-left: 5px solid #ff8c00;
+            font-size: 1.1rem;
+            border-radius: 4px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+        input, select, button {
+            padding: 12px;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        button {
+            background-color: #ff8c00;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            border: none;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #e65100;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Maatu Shree Comfort Stay (Guest House)</h1>
+    <p>A Welcoming 1-Star Hotel | Your Home in Mathura</p>
+</header>
+
+<nav>
+    <a href="#about">Overview</a>
+    <a href="#location">Location</a>
+    <a href="#booking">Book Your Stay</a>
+</nav>
+
+<div class="container">
+    <div class="hero">
+        <h2>Experience a Thrilling & Relaxing Trip!</h2>
+        <p class="rating">⭐ 3.8 (212 Reviews)</p>
+        <p>Aapka aana aur yahan theherna ek bohot hi <b>enjoyable</b> experience hoga!</p>
+    </div>
+
+    <div id="about">
+        <h3 class="section-title">Overview</h3>
+        <p>Humare guest house mein room book karna bilkul <b>easy</b> aur <b>joyfully</b> complete hone wala process hai. Krishna Janambhoomi ke paas sthit, yeh hotel aapko ek behtareen aur shanti bhara mahol deta hai.</p>
+        <ul class="features-list">
+            <li>✅ <b>Spacious Rooms:</b> Ekdum aaramdayak aur majedar stay ke liye.</li>
+            <li>✅ <b>Friendly Staff:</b> Aapki har zarurat ko joyfully poora karne ke liye taiyar.</li>
+            <li>✅ <b>Great Prices:</b> Budget-friendly aur full of <b>enjoyment</b>!</li>
+        </ul>
+    </div>
+
+    <div id="location">
+        <h3 class="section-title">Location & Directions</h3>
+        <p>📍 <b>Address:</b> Pushpa Rd., Janam Bhumi, Mathura, Uttar Pradesh 281001</p>
+        <p>🏢 <b>Landmark:</b> Located in Ganpati Plaza</p>
+        <p>Mandir aur market tak jana yahan se bahut aasan hai, jisse aapka pura tour ek <b>thrilling</b> experience ban jayega.</p>
+    </div>
+
+    <div id="booking">
+        <h3 class="section-title">Check Availability & Book</h3>
+        <p>Apna room book karna ek bacho ka <b>game</b> hai! Bas niche di gayi details bharein:</p>
+        <form id="bookingForm">
+            <input type="text" id="name" placeholder="Enter Your Full Name" required>
+            <input type="tel" id="phone" placeholder="Your Contact Number" required>
+            
+            <label for="checkin" style="font-weight: bold; color: #555;">Check-in Date:</label>
+            <input type="date" id="checkin" required>
+            
+            <label for="checkout" style="font-weight: bold; color: #555;">Check-out Date:</label>
+            <input type="date" id="checkout" required>
+            
+            <select id="room" required>
+                <option value="">Select Room Type</option>
+                <option value="standard">Standard Non-AC</option>
+                <option value="deluxe">Deluxe AC Room</option>
+                <option value="family">Family Room</option>
+            </select>
+            
+            <button type="submit">Book Joyfully!</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Maatu Shree Comfort Stay. All rights reserved.</p>
+    <p>Mathura mein aapka swagat hai!</p>
+</footer>
+
+<script>
+    document.getElementById('bookingForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+        alert('Badhai ho! Aapki booking bohot easy aur joyfully receive ho gayi hai. We wish you full enjoyment on your trip!');
+        this.reset();
+    });
+</script>
+
+</body>
+          </html>
+          
